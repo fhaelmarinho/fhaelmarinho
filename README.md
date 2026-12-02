@@ -9,21 +9,12 @@
 </div>
 <br>
 
-🇧🇷 Português
+I build *end-to-end* web products: reliable, well-documented APIs on the back-end and intuitive interfaces on the front-end.
 
-Desenvolvedor Web Full-Stack | Python, FastAPI, Django, JavaScript & UX Architecture
+With **15+ years** across UX, product ownership and systems analysis, I don't just ship code. I make sure it solves the right problem. I've worked in agile squads (**Scrum, Kanban**) in cross-border teams (🇧🇷 Brazil & 🇪🇺 Europe), and I'm comfortable owning a feature from discovery to deployment.
 
-Desenvolvedor Full-Stack focado na criação de aplicações web completas, combinando APIs RESTful performáticas no back-end (FastAPI, Django, PostgreSQL) com interfaces funcionais e centradas no usuário no front-end. Atuação em squads ágeis (Scrum, Kanban) em contextos nacionais e internacionais (Brasil e Europa).
+**Key Differentiator:** An MSc in Information Science, combined with hands-on experience in UX and Product Ownership, lets me bridge software engineering, user experience and business strategy.
 
-Diferencial: A bagagem em Mestrado em Ciência da Informação, UX/Arquitetura de Informação e Product Ownership me permite alinhar código limpo e arquitetura escalável à estratégia de produto, usabilidade e entregas de alto valor para o negócio.
-
-🇬🇧 English
-
-Full-Stack Web Developer | Python, FastAPI, Django, JavaScript & UX Architecture
-
-Full-Stack Developer focused on building end-to-end web applications, combining high-performance RESTful APIs on the back-end (FastAPI, Django, PostgreSQL) with user-centered front-end interfaces. Experienced in agile squads (Scrum, Kanban) across cross-border environments (BR & EU).
-
-Key Differentiator: An MSc in Information Science, coupled with a background in UX/Information Architecture and Product Ownership, enables me to bridge software engineering with user experience and business strategy.
 
 ### 🌐 Find me arround the web  
 
