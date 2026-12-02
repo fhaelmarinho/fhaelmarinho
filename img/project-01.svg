@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F4F5F7"/>
+  <rect x="64" y="56" width="672" height="388" rx="12" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1.5"/>
+  <!-- Top window bar -->
+  <rect x="64" y="56" width="672" height="44" rx="12" fill="#FAFAFB"/>
+  <path d="M64 100H736" stroke="#E4E6EB" stroke-width="1.5"/>
+  <circle cx="92" cy="78" r="5" fill="#D5D9E0"/>
+  <circle cx="110" cy="78" r="5" fill="#D5D9E0"/>
+  <circle cx="128" cy="78" r="5" fill="#D5D9E0"/>
+  <rect x="310" y="71" width="180" height="14" rx="7" fill="#ECEEF2"/>
+  <!-- Sidebar IA Tree -->
+  <rect x="88" y="124" width="160" height="296" rx="8" fill="#F8F9FB" stroke="#ECEEF2" stroke-width="1"/>
+  <rect x="108" y="144" width="88" height="10" rx="5" fill="#18181B"/>
+  <rect x="108" y="174" width="112" height="8" rx="4" fill="#2563EB" fill-opacity="0.25"/>
+  <rect x="108" y="196" width="96" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="122" y="216" width="80" height="6" rx="3" fill="#E4E6EB"/>
+  <rect x="122" y="232" width="70" height="6" rx="3" fill="#E4E6EB"/>
+  <rect x="108" y="254" width="104" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="108" y="276" width="90" height="8" rx="4" fill="#D5D9E0"/>
+  <!-- Main Dashboard Grid -->
+  <rect x="272" y="124" width="440" height="88" rx="8" fill="#F8F9FB" stroke="#ECEEF2" stroke-width="1"/>
+  <rect x="292" y="144" width="140" height="12" rx="6" fill="#18181B"/>
+  <rect x="292" y="168" width="240" height="8" rx="4" fill="#9CA3AF" fill-opacity="0.5"/>
+  <rect x="292" y="184" width="180" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="612" y="148" width="80" height="32" rx="6" fill="#2563EB"/>
+  <!-- Three KPI Cards -->
+  <rect x="272" y="232" width="136" height="90" rx="8" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+  <rect x="290" y="252" width="56" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="290" y="274" width="82" height="18" rx="4" fill="#18181B"/>
+  <rect x="424" y="232" width="136" height="90" rx="8" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+  <rect x="442" y="252" width="64" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="442" y="274" width="76" height="18" rx="4" fill="#2563EB"/>
+  <rect x="576" y="232" width="136" height="90" rx="8" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+  <rect x="594" y="252" width="52" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="594" y="274" width="88" height="18" rx="4" fill="#18181B"/>
+  <!-- Bottom bar chart -->
+  <rect x="272" y="338" width="440" height="82" rx="8" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1"/>
+  <rect x="298" y="382" width="28" height="22" rx="4" fill="#E4E6EB"/>
+  <rect x="342" y="368" width="28" height="36" rx="4" fill="#D5D9E0"/>
+  <rect x="386" y="356" width="28" height="48" rx="4" fill="#2563EB" fill-opacity="0.8"/>
+  <rect x="430" y="372" width="28" height="32" rx="4" fill="#D5D9E0"/>
+  <rect x="474" y="362" width="28" height="42" rx="4" fill="#2563EB"/>
+  <rect x="518" y="376" width="28" height="28" rx="4" fill="#E4E6EB"/>
+  <rect x="562" y="352" width="28" height="52" rx="4" fill="#18181B"/>
+  <rect x="606" y="366" width="28" height="38" rx="4" fill="#D5D9E0"/>
+  <rect x="650" y="374" width="28" height="30" rx="4" fill="#E4E6EB"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F2F4F8"/>
+  <!-- Connecting flow arrows -->
+  <path d="M276 250H322" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="4 4"/>
+  <path d="M478 250H524" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Mobile Screen 1 -->
+  <rect x="116" y="72" width="160" height="356" rx="24" fill="#FFFFFF" stroke="#E2E5EC" stroke-width="2"/>
+  <rect x="166" y="88" width="60" height="6" rx="3" fill="#E4E6EB"/>
+  <rect x="136" y="118" width="120" height="86" rx="10" fill="#EEF2FF"/>
+  <circle cx="196" cy="161" r="20" fill="#2563EB" fill-opacity="0.2"/>
+  <circle cx="196" cy="161" r="9" fill="#2563EB"/>
+  <rect x="136" y="224" width="94" height="10" rx="5" fill="#18181B"/>
+  <rect x="136" y="246" width="116" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="136" y="262" width="102" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="136" y="364" width="120" height="36" rx="8" fill="#18181B"/>
+  <!-- Mobile Screen 2 (Center Elevated) -->
+  <rect x="320" y="54" width="160" height="392" rx="24" fill="#FFFFFF" stroke="#18181B" stroke-width="2"/>
+  <rect x="370" y="70" width="60" height="6" rx="3" fill="#D5D9E0"/>
+  <rect x="340" y="98" width="84" height="12" rx="6" fill="#18181B"/>
+  <rect x="340" y="126" width="120" height="58" rx="10" fill="#F8F9FB" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="354" y="142" width="64" height="8" rx="4" fill="#2563EB"/>
+  <rect x="354" y="158" width="90" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="340" y="198" width="120" height="58" rx="10" fill="#F8F9FB" stroke="#E4E6EB" stroke-width="1"/>
+  <rect x="354" y="214" width="72" height="8" rx="4" fill="#9CA3AF"/>
+  <rect x="354" y="230" width="82" height="8" rx="4" fill="#E4E6EB"/>
+  <rect x="340" y="270" width="120" height="58" rx="10" fill="#F8F9FB" stroke="#E4E6EB" stroke-width="1"/>
+  <rect x="354" y="286" width="58" height="8" rx="4" fill="#9CA3AF"/>
+  <rect x="354" y="302" width="90" height="8" rx="4" fill="#E4E6EB"/>
+  <rect x="340" y="382" width="120" height="36" rx="8" fill="#2563EB"/>
+  <!-- Mobile Screen 3 -->
+  <rect x="524" y="72" width="160" height="356" rx="24" fill="#FFFFFF" stroke="#E2E5EC" stroke-width="2"/>
+  <rect x="574" y="88" width="60" height="6" rx="3" fill="#E4E6EB"/>
+  <circle cx="604" cy="176" r="34" fill="#ECFDF5"/>
+  <path d="M590 176L600 186L620 164" stroke="#10B981" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="554" y="234" width="100" height="10" rx="5" fill="#18181B"/>
+  <rect x="546" y="256" width="116" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="562" y="272" width="84" height="8" rx="4" fill="#D5D9E0"/>
+  <rect x="544" y="364" width="120" height="36" rx="8" fill="#F4F5F7" stroke="#E4E6EB" stroke-width="1"/>
+</svg>

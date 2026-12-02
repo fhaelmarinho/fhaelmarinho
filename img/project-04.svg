@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F4F6F9"/>
+  <!-- Information Architecture Sitemap & Taxonomy Diagram -->
+  <!-- Root Node -->
+  <rect x="316" y="64" width="168" height="48" rx="8" fill="#18181B"/>
+  <rect x="348" y="84" width="104" height="8" rx="4" fill="#FFFFFF"/>
+  <!-- Connector lines -->
+  <path d="M400 112V156" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M168 156H632" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M168 156V196" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M400 156V196" stroke="#2563EB" stroke-width="2"/>
+  <path d="M632 156V196" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- Level 2 Nodes -->
+  <rect x="92" y="196" width="152" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="120" y="214" width="96" height="8" rx="4" fill="#18181B"/>
+  <rect x="324" y="196" width="152" height="44" rx="8" fill="#2563EB"/>
+  <rect x="352" y="214" width="96" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="556" y="196" width="152" height="44" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="584" y="214" width="96" height="8" rx="4" fill="#18181B"/>
+  <!-- Level 3 Vertical Lines -->
+  <path d="M168 240V288" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M400 240V288" stroke="#2563EB" stroke-width="1.5"/>
+  <path d="M632 240V288" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Level 3 Cards -->
+  <rect x="92" y="288" width="152" height="140" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="112" y="312" width="112" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="112" y="336" width="96" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="112" y="360" width="104" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="112" y="384" width="84" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="324" y="288" width="152" height="140" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="344" y="312" width="112" height="8" rx="4" fill="#2563EB"/>
+  <rect x="344" y="336" width="96" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="344" y="360" width="104" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="344" y="384" width="84" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="556" y="288" width="152" height="140" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="576" y="312" width="112" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="576" y="336" width="96" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="576" y="360" width="104" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="576" y="384" width="84" height="8" rx="4" fill="#E2E8F0"/>
+</svg>
