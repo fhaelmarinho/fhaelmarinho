@@ -19,9 +19,11 @@
 
 ---
 
-Hi, I'm **Rafael Marinho**. I connect information architecture, user experience, and full-stack development to turn complex systems into intuitive, accessible, and scalable digital products.
+I build end-to-end web products: reliable, well-documented APIs on the back-end and intuitive interfaces on the front-end.
 
-My work sits at the intersection of research, content structuring, and interface engineering. I believe a great product starts with the logical organization of information and comes to life through clean, semantic, and responsive code.
+With 15+ years across UX, product ownership and systems analysis, I don't just ship code. I make sure it solves the right problem. I've worked in agile squads (Scrum, Kanban) in cross-border teams (🇧🇷 Brazil & 🇪🇺 Europe), and I'm comfortable owning a feature from discovery to deployment.
+
+Key Differentiator: An MSc in Information Science, combined with hands-on experience in UX and Product Ownership, lets me bridge software engineering, user experience and business strategy.
 
 **Navigation:** [Disciplines](#-disciplines) · [Selected work](#-selected-work) · [Skills](#-skills) · [Experience](#-professional-experience) · [Education](#-education) · [Contact](#-contact)
 
@@ -41,7 +43,7 @@ My work sits at the intersection of research, content structuring, and interface
 
 ### 1. Institutional Portal & Internet Banking: Caixa Econômica Federal
 
-<a href="cases/en/01-caixa-portal-ibc.md"><img src="asset/img/project-01.jpg" alt="Caixa Institutional Portal and Internet Banking" width="720" /></a>
+<a href="cases/en/01-caixa-portal-ibc.md"><img src="img/project-01.jpg" alt="Caixa Institutional Portal and Internet Banking" width="720" /></a>
 
 `Information Architecture` `Prototyping` `UX Design`
 
