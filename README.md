@@ -1,4 +1,4 @@
-![banner](GithubBanner.jpeg)
+![banner](GithubBanner.jpg)
 
 # >_  Rafael Marinho 
 
