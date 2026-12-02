@@ -87,13 +87,13 @@ With **15+ years** across UX, product ownership and systems analysis, I don't ju
 ### 📌 Projects
 
 | Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Análise Transparência](https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia)** | Coleta, limpeza e visualização de dados públicos. | ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white) |
-| **[Busca CEP API](https://busca-cep-fast-api.vercel.app/docs)** | Consulta de endereços integrada à ViaCEP. | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) |
-| **[Consulta Municípios API](https://api-municipios-info.vercel.app/app)** | Consulta de municípios via API do IBGE. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| **[Spotify Recommender](https://github.com/fhaelmarinho/spotify_recommendations)** | API de recomendação baseada em gêneros. | ![REST API](https://img.shields.io/badge/-REST-4CAF50?logo=swagger&logoColor=white) |
-| **[PDF to Docx](https://github.com/fhaelmarinho/PDFtoDOCX)** | Conversor automático com interface web. | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) |
-| **[Amazon Scraper](https://github.com/fhaelmarinho/Amazon-API)** | Monitoramento de preços em tempo real. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
+|---|---|---|
+| [Transparency Data Analysis](https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia) | Collects, cleans and visualizes public government data. | ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white) |
+| [CEP Lookup API](https://busca-cep-fast-api.vercel.app/docs) | Brazilian address lookup API integrated with ViaCEP. | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) |
+| [Municipalities API](https://api-municipios-info.vercel.app/app) | Brazilian municipality data lookup via the IBGE API. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
+| [Spotify Recommender](https://github.com/fhaelmarinho/spotify_recommendations) | Genre-based music recommendation API. | ![REST API](https://img.shields.io/badge/-REST-4CAF50?logo=swagger&logoColor=white) |
+| [PDF to Docx](https://github.com/fhaelmarinho/PDFtoDOCX) | Automatic PDF-to-DOCX converter with a web interface. | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) |
+| [Amazon Scraper](https://github.com/fhaelmarinho/Amazon-API) | Real-time price monitoring. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
 
 ---
 
