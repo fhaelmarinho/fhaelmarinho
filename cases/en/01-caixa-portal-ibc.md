@@ -13,7 +13,7 @@ Complete mapping of the Caixa Portal, structural definition via site map, taxono
 | **Scope** | Caixa Portal & IBC |
 | **Focus** | Ease of use and findability |
 
-![Overview of the Caixa Institutional Portal and Internet Banking case study](../../asset/img/project-01.jpg)
+<img src="../../img/project-01.jpg" width="400" />
 
 ## 01. Diagnosis & structure
 
