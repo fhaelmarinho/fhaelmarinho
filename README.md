@@ -11,7 +11,6 @@
 <img src="img/avatar-rafael.jpeg" alt="Portrait of Rafael Marinho" width="160" />
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%232E87FB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fhaelmarinho)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://www.github.com/fhaelmarinho)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fhaelmarinho@gmail.com)
 [![Lattes](https://img.shields.io/badge/-Lattes%20CV-0B5FA5?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907)
 
@@ -96,6 +95,7 @@ Key Differentiator: An MSc in Information Science, combined with hands-on experi
   </tr>
 </table>
 
+
 ## 🛠️ Skills
 
 | Area | Focus |
@@ -103,6 +103,7 @@ Key Differentiator: An MSc in Information Science, combined with hands-on experi
 | **Information Architecture** | Content taxonomies and ontologies · Sitemaps and navigation flows · Card sorting and tree testing · Conceptual systems modeling |
 | **UX & Interface Design** | Discovery and user interviews · Wireframes and interactive prototyping · Usability testing and heuristics · Design systems and style guides |
 | **Full-Stack Development** | Semantic and accessible HTML5 (WCAG) · Modern CSS3, Flexbox/Grid, and variables · Websites, landing pages, and web systems (PHP & Python) · Integration and UI performance |
+
 
 ### 🛠️ Tech Stack
 
@@ -152,26 +153,11 @@ Key Differentiator: An MSc in Information Science, combined with hands-on experi
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fhaelmarinho&mode=daily&theme=midnight_purple&title_color=DA70D6&icon_color=EE82EE" alt="GitHub Stats" width="30%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fhaelmarinho&theme=midnight_purple" alt="Profile Details" width="65%" />
 
-
----
-
-### 📌 Projects
-
-| Project                                                      | Description                                             | Tech Stack                                                   |
-| ------------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------------ |
-| [Transparency Data Analysis](https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia) | Collects, cleans and visualizes public government data. | ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white) |
-| [CEP Lookup API](https://busca-cep-fast-api.vercel.app/docs) | Brazilian address lookup API integrated with ViaCEP.    | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) |
-| [Municipalities API](https://api-municipios-info.vercel.app/app) | Brazilian municipality data lookup via the IBGE API.    | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [Spotify Recommender](https://github.com/fhaelmarinho/spotify_recommendations) | Genre-based music recommendation API.                   | ![REST API](https://img.shields.io/badge/-REST-4CAF50?logo=swagger&logoColor=white) |
-| [PDF to Docx](https://github.com/fhaelmarinho/PDFtoDOCX)     | Automatic PDF-to-DOCX converter with a web interface.   | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) |
-| [Amazon Scraper](https://github.com/fhaelmarinho/Amazon-API) | Real-time price monitoring.                             | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-
 ---
 
 
 <p align="center">
-    Made with 💜 by <b>Rafael Marinho</b>
+    Made with 💜 by <b>Rafael Marinho</b> © 2026 Developer, Information Architect & UX.
 </p>
-[Send email](mailto:fhaelmarinho@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fhaelmarinho) · [GitHub](https://www.github.com/fhaelmarinho) · [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907)
 
-<sub>© 2026 Rafael Marinho. Developer, Information Architect & UX.</sub>
+
