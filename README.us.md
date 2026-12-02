@@ -1,21 +1,19 @@
 <div align="center">
 
-🇧🇷 [Português](README.md) · 🇺🇸 **English**
-
 # Rafael Marinho
 
 **Developer, Information Architect & UX**
 
 *Structuring information and interfaces with clarity, method, and code.*
 
-<img src="asset/img/avatar-rafael.jpeg" alt="Portrait of Rafael Marinho" width="160" />
+<img src="img/avatar-rafael.jpeg" alt="Portrait of Rafael Marinho" width="160" />
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%232E87FB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fhaelmarinho)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://www.github.com/fhaelmarinho)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fhaelmarinho@gmail.com)
 [![Lattes](https://img.shields.io/badge/-Lattes%20CV-0B5FA5?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907)
 
-[**Download Resume (PDF)**](asset/resume-rafael-marinho.pdf)
+[**Download Resume (PDF)**](resume-rafael-marinho.pdf)
 
 </div>
 
@@ -53,7 +51,7 @@ Mapping, restructuring the navigation tree, and redesigning the operational dash
 
 ### 2. Systems Development & Integration: Barros & Oliveira
 
-<a href="cases/en/02-barros-oliveira.md"><img src="asset/img/project-02.png" alt="Barros & Oliveira digital ecosystem" width="720" /></a>
+<a href="cases/en/02-barros-oliveira.md"><img src="img/project-02.png" alt="Barros & Oliveira digital ecosystem" width="720" /></a>
 
 `Web Development` `Requirements Analysis` `Product Management`
 
@@ -63,7 +61,7 @@ End-to-end journey mapping and multi-channel digital ecosystem architecture focu
 
 ### 3. Clinic & Hospital Management ERP: Azuremed
 
-<a href="cases/en/03-azuremed-erp.md"><img src="asset/img/project-03.jpeg" alt="Azuremed healthcare ERP" width="720" /></a>
+<a href="cases/en/03-azuremed-erp.md"><img src="img/project-03.jpeg" alt="Azuremed healthcare ERP" width="720" /></a>
 
 `UX Strategy` `Information Architecture` `Requirements Analysis`
 
@@ -73,7 +71,7 @@ Structuring the information architecture and user experience of a complete ERP f
 
 ### 4. Public Travel Expense Analysis
 
-<a href="cases/en/04-gastos-viagens-transparencia.md"><img src="asset/img/project-04.jpg" alt="Public travel expense analysis" width="720" /></a>
+<a href="cases/en/04-gastos-viagens-transparencia.md"><img src="img/project-04.jpg" alt="Public travel expense analysis" width="720" /></a>
 
 `Data Analysis` `ETL` `Open Data` · Python, Jupyter, Pandas
 
