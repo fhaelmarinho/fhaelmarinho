@@ -1,41 +1,108 @@
-![banner](GithubBanner.jpg)
-
-# >_  Rafael Marinho 
+<img src="GithubBanner.jpg" alt="Portrait of Rafael Marinho"/>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=Profile+In+{Development}+%7C+Code+in+Progress!;Software+Engineer+Full-stack+%7C+Python+|+SQL" alt="Typing SVG" />
-  </a>
+
+# Rafael Marinho
+
+**Developer, Information Architect & UX**
+
+*Structuring information and interfaces with clarity, method, and code.*
+
+<img src="img/avatar-rafael.jpeg" alt="Portrait of Rafael Marinho" width="160" />
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%232E87FB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fhaelmarinho)
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://www.github.com/fhaelmarinho)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fhaelmarinho@gmail.com)
+[![Lattes](https://img.shields.io/badge/-Lattes%20CV-0B5FA5?style=for-the-badge)](https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907)
+
+[**Download Resume (PDF)**](resume-rafael-marinho.pdf)
+
 </div>
 
-<br>
+---
 
-I build *end-to-end* web products: reliable, well-documented APIs on the back-end and intuitive interfaces on the front-end.
+I build end-to-end web products: reliable, well-documented APIs on the back-end and intuitive interfaces on the front-end.
 
-With **15+ years** across UX, product ownership and systems analysis, I don't just ship code. I make sure it solves the right problem. I've worked in agile squads (**Scrum, Kanban**) in cross-border teams (🇧🇷 Brazil & 🇪🇺 Europe), and I'm comfortable owning a feature from discovery to deployment.
+With 15+ years across UX, product ownership and systems analysis, I don't just ship code. I make sure it solves the right problem. I've worked in agile squads (Scrum, Kanban) in cross-border teams (🇧🇷 Brazil & 🇪🇺 Europe), and I'm comfortable owning a feature from discovery to deployment.
 
-**Key Differentiator:** An MSc in Information Science, combined with hands-on experience in UX and Product Ownership, lets me bridge software engineering, user experience and business strategy.
-
-
-### 🌐 Find me arround the web  
-
-<div> 
-  <a href="https://www.linkedin.com/in/fhaelmarinho" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%232E87FB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-     </a> 
-  <a href="https://www.youtube.com/@codewithfhael" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  <a href="mailto:fhaelmarinho@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://www.instagram.com/fhaelmarinho" target="_blank">
-    <img src="https://img.shields.io/badge/instagram-126fa5?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram">
-
-
-</div>  
+Key Differentiator: An MSc in Information Science, combined with hands-on experience in UX and Product Ownership, lets me bridge software engineering, user experience and business strategy.
 
 ---
+
+## 🧭 Disciplines
+
+| | Discipline | What I do |
+|:-:|---|---|
+| **01** | **Information Architecture** | Content structuring, taxonomies, navigation flows, card sorting, and mental modeling to reduce friction and make products clear. |
+| **02** | **User Experience (UX)** | User research, wireframes, interactive prototyping, and consistent design systems focused on usability, visual clarity, and accessibility. |
+| **03** | **Full-Stack Development** | Building websites, landing pages, and complete web applications with Python, Django, and Flask, uniting robust back-ends, APIs, and data modeling with semantic, responsive, high-performance interfaces. |
+
+---
+
+## 📌 Selected work
+
+<table>
+  <tr>
+    <td width="40%" valign="top">
+      <a href="cases/en/01-caixa-portal-ibc.md">
+        <img src="img/project-01.jpg" alt="Caixa Institutional Portal and Internet Banking" width="100%" />
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>1. Institutional Portal &amp; Internet Banking: Caixa Econômica Federal</h3>
+      <code>Information Architecture</code> <code>Prototyping</code> <code>UX Design</code>
+      <p>Mapping, restructuring the navigation tree, and redesigning the operational dashboard, reducing critical search steps and standardizing key indicators.</p>
+      <p>👉 <a href="cases/en/01-caixa-portal-ibc.md"><b>View case study</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      <a href="cases/en/02-barros-oliveira.md">
+        <img src="img/project-02.png" alt="Barros & Oliveira digital ecosystem" width="100%" />
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>2. Systems Development &amp; Integration: Barros &amp; Oliveira</h3>
+      <code>Web Development</code> <code>Requirements Analysis</code> <code>Product Management</code>
+      <p>End-to-end journey mapping and multi-channel digital ecosystem architecture focused on conversion, CRM integration, and cognitive clarity: institutional site, blog, online store, HubSpot CRM, and analytics for a European citizenship and immigration consultancy.</p>
+      <p>👉 <a href="cases/en/02-barros-oliveira.md"><b>View project</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      <a href="cases/en/03-azuremed-erp.md">
+        <img src="img/project-03.jpeg" alt="Azuremed healthcare ERP" width="100%" />
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>3. Clinic &amp; Hospital Management ERP: Azuremed</h3>
+      <code>UX Strategy</code> <code>Information Architecture</code> <code>Requirements Analysis</code>
+      <p>Structuring the information architecture and user experience of a complete ERP for clinics, offices, and hospitals, integrating EHR, scheduling, call center, reception, billing, denials management, and finance. Used by <b>50+ clinics and hospitals</b>.</p>
+      <p>👉 <a href="cases/en/03-azuremed-erp.md"><b>View project</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" valign="top">
+      <a href="cases/en/04-gastos-viagens-transparencia.md">
+        <img src="img/project-04.jpg" alt="Public travel expense analysis" width="100%" />
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <h3>4. Public Travel Expense Analysis</h3>
+      <code>Data Analysis</code> <code>ETL</code> <code>Open Data</code> · Python, Jupyter, Pandas
+      <p>Exploration, cleaning, and visualization of open datasets from Brazil's Transparency Portal (Gov.br) on Federal Government flight and lodging expenses, using Python and Jupyter Notebook to identify spending patterns and concentration.</p>
+      <p>👉 <a href="cases/en/04-gastos-viagens-transparencia.md"><b>View case study</b></a> · <a href="https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia">Notebook on GitHub</a></p>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Skills
+
+| Area | Focus |
+|---|---|
+| **Information Architecture** | Content taxonomies and ontologies · Sitemaps and navigation flows · Card sorting and tree testing · Conceptual systems modeling |
+| **UX & Interface Design** | Discovery and user interviews · Wireframes and interactive prototyping · Usability testing and heuristics · Design systems and style guides |
+| **Full-Stack Development** | Semantic and accessible HTML5 (WCAG) · Modern CSS3, Flexbox/Grid, and variables · Websites, landing pages, and web systems (PHP & Python) · Integration and UI performance |
 
 ### 🛠️ Tech Stack
 
@@ -105,4 +172,6 @@ With **15+ years** across UX, product ownership and systems analysis, I don't ju
 <p align="center">
     Made with 💜 by <b>Rafael Marinho</b>
 </p>
+[Send email](mailto:fhaelmarinho@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fhaelmarinho) · [GitHub](https://www.github.com/fhaelmarinho) · [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907)
 
+<sub>© 2026 Rafael Marinho. Developer, Information Architect & UX.</sub>
