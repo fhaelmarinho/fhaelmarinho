@@ -8,7 +8,7 @@
 
 *Structuring information and interfaces with clarity, method, and code.*
 
-<img src="img/avatar-rafael.jpeg" alt="Portrait of Rafael Marinho" width="160" />
+<!-- <img src="img/avatar-rafael.jpeg" alt="Portrait of Rafael Marinho" width="160" /> -->
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%232E87FB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fhaelmarinho)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fhaelmarinho@gmail.com)
