@@ -13,7 +13,7 @@ Complete mapping of the Caixa Portal, structural definition via site map, taxono
 | **Scope** | Caixa Portal & IBC |
 | **Focus** | Ease of use and findability |
 
-<img src="../../img/project-01.jpg" width="400" />
+<img src="../../img/project-01.jpg"/>
 
 ## 01. Diagnosis & structure
 
