@@ -44,4 +44,4 @@ Strategic project spanning development, requirements analysis, and product manag
 
 Explore other portfolio projects or get in touch to discuss development, requirements analysis, product management, and UX.
 
-[← View all projects](../../README.en.md#-selected-work) · [Send email](mailto:fhaelmarinho@gmail.com)
+[← View all projects](../../README.md#-selected-work) · [Send email](mailto:fhaelmarinho@gmail.com)
