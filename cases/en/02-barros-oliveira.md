@@ -13,7 +13,7 @@ Strategic project spanning development, requirements analysis, and product manag
 | **Role** | Dev, Requirements & Product |
 | **Ecosystem** | Site, Blog, Store, CRM & Analytics |
 
-![Barros & Oliveira digital ecosystem](../../asset/img/project-02.png)
+![Barros & Oliveira digital ecosystem](../../img/project-02.png)
 
 ## 01. Product & digital platform
 
@@ -38,7 +38,7 @@ Strategic project spanning development, requirements analysis, and product manag
 | **Analytics, Search Console & AdSense** | Google Analytics integration for traffic and conversion metrics · Google Search Console setup for indexing and technical SEO · Google AdSense integration to monetize editorial content |
 | **Meta Pixel tracking** | Installation and validation of Meta Pixel funnel events · Conversion tracking on forms and the online store · Measurement foundation for campaign and audience optimization |
 
-![Screens of Barros & Oliveira Consultores Associados: institutional site, blog, and online store](../../asset/img/project-02-telas.jpeg)
+![Screens of Barros & Oliveira Consultores Associados: institutional site, blog, and online store](../../img/project-02-telas.jpeg)
 
 ---
 
