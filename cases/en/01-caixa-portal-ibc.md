@@ -42,4 +42,4 @@ Complete mapping of the Caixa Portal, structural definition via site map, taxono
 
 Explore other portfolio projects or get in touch to discuss information architecture, UX, and digital product engineering.
 
-[← View all projects](../../README.en.md#-selected-work) · [Send email](mailto:fhaelmarinho@gmail.com)
+[← View all projects](../../README.md#-selected-work) · [Send email](mailto:fhaelmarinho@gmail.com)
