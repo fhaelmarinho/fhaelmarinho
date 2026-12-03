@@ -60,7 +60,7 @@ Key Differentiator: An MSc in Information Science, combined with hands-on experi
         <img src="img/project-02.png" alt="Barros & Oliveira digital ecosystem" width="100%" />
       </a>
     </td>
-    <td width="60%" valign="top">
+    <td width="60%" valign="center">
       <h3>2. Systems Development &amp; Integration: Barros &amp; Oliveira</h3>
       <code>Web Development</code> <code>Requirements Analysis</code> <code>Product Management</code>
       <p>End-to-end journey mapping and multi-channel digital ecosystem architecture focused on conversion, CRM integration, and cognitive clarity: institutional site, blog, online store, HubSpot CRM, and analytics for a European citizenship and immigration consultancy.</p>
