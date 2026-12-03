@@ -13,7 +13,7 @@ Led the end-to-end creation of a medical ERP used by over 50 clinics and hospita
 | **Role** | Strategy, UX & Requirements |
 | **Methods & tooling** | Scrum, Kanban · Axure RP Pro |
 
-![Screens and architecture of the Azuremed healthcare management ERP](../../asset/img/project-03.jpeg)
+![Screens and architecture of the Azuremed healthcare management ERP](../../img/project-03.jpeg)
 
 ## 01. Impact & results
 
@@ -40,7 +40,7 @@ I conducted discovery workshops with physicians, receptionists, and administrato
 | Schedule Management | | Finance |
 | | | Health Plans & Insurance |
 
-![Azuremed ERP screens](../../asset/img/project-03-telas.jpeg)
+![Azuremed ERP screens](../../img/project-03-telas.jpeg)
 
 ---
 
