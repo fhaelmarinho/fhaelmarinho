@@ -1,4 +1,4 @@
-[← Back to portfolio](../../README.en.md)
+[← Back to portfolio](../../README.md)
 
 # Public Servant Travel Spending: Transparency Portal
 
@@ -15,7 +15,7 @@ Exploratory Data Analysis (EDA) of travel expenses for Brazilian federal civil s
 | **Stack** | Python, Pandas & Matplotlib |
 | **Environment** | Jupyter Notebook (EDA) |
 
-![Visualization of Federal Government public travel and per diem expense analysis](../../asset/img/project-04.jpg)
+![Visualization of Federal Government public travel and per diem expense analysis](../../img/project-04.jpg)
 
 ## 01. Project description
 
@@ -46,4 +46,4 @@ Raw data was extracted directly from the Transparency Portal in CSV format, cove
 
 ---
 
-[← View all projects](../../README.en.md#-selected-work) · [Send email](mailto:fhaelmarinho@gmail.com)
+[← View all projects](../../README.md#-selected-work) · [Send email](mailto:fhaelmarinho@gmail.com)
