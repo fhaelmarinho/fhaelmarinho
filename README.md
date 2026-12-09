@@ -95,16 +95,6 @@ Key Differentiator: An MSc in Information Science, combined with hands-on experi
   </tr>
 </table>
 
-
-## 🛠️ Skills
-
-| Area | Focus |
-|---|---|
-| **Information Architecture** | Content taxonomies and ontologies · Sitemaps and navigation flows · Card sorting and tree testing · Conceptual systems modeling |
-| **UX & Interface Design** | Discovery and user interviews · Wireframes and interactive prototyping · Usability testing and heuristics · Design systems and style guides |
-| **Full-Stack Development** | Semantic and accessible HTML5 (WCAG) · Modern CSS3, Flexbox/Grid, and variables · Websites, landing pages, and web systems (PHP & Python) · Integration and UI performance |
-
-
 ### 🛠️ Tech Stack
 
 |          Category          | Stack                                                        |
